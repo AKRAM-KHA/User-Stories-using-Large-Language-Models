@@ -43,7 +43,7 @@ The proposed pipeline consists of five main stages:
 
 1. **Data Preparation:** Collection and preparation of mobile application reviews.
 2. **Requirement Extraction and Classification:** Extraction of atomic RE statements and classification into RE categories and Functional/Non-Functional types.
-3. **Classification Validation:** Independent evaluation using Qwen3-Coder:30B as an LLM-as-a-Judge and human assessment.
+3. **Classification Validation:** Independent evaluation using qwen3:30b as an LLM-as-a-Judge and human assessment.
 4. **User-Story Generation:** Transformation of validated requirements into structured user stories using DeepSeek-R1:32B.
 5. **User-Story Validation and Adjudication:** Evaluation of generated stories through LLM-based and human assessment, followed by correction of identified invalid cases.
 
@@ -53,7 +53,7 @@ The proposed pipeline consists of five main stages:
 |---|---|
 | Requirement extraction and classification | DeepSeek-R1:32B |
 | User-story generation | DeepSeek-R1:32B |
-| LLM-as-a-Judge | Qwen3-Coder:30B |
+| LLM-as-a-Judge | qwen3:30b |
 | Local model deployment | Ollama |
 | Programming language | Python |
 | Development environment | Visual Studio Code |
